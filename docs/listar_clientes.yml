@@ -1,0 +1,8 @@
+summary: Listar todos os clientes cadastrados
+tags:
+  - Clientes
+responses:
+  200:
+    description: Lista de clientes retornada com sucesso
+  500:
+    description: Erro interno no banco de dados

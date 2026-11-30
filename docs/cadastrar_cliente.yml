@@ -1,0 +1,36 @@
+summary: Cadastrar um novo cliente
+tags:
+  - Clientes
+consumes:
+  - application/json
+parameters:
+  - in: body
+    name: cliente
+    required: true
+    schema:
+      type: object
+      required:
+        - nome
+        - email
+      properties:
+        nome:
+          type: string
+          example: Maria Silva
+        email:
+          type: string
+          example: maria@example.com
+        telefone:
+          type: string
+          example: "19988887777"
+        endereco:
+          type: string
+          example: Campinas, SP
+responses:
+  201:
+    description: Cliente cadastrado com sucesso
+  400:
+    description: Dados inválidos
+  409:
+    description: Email já cadastrado
+  500:
+    description: Erro interno no banco de dados

@@ -1,0 +1,16 @@
+summary: Excluir um cliente pelo ID
+tags:
+  - Clientes
+parameters:
+  - name: id
+    in: path
+    type: integer
+    required: true
+    description: ID do cliente
+responses:
+  200:
+    description: Cliente excluído com sucesso
+  404:
+    description: Cliente não encontrado
+  500:
+    description: Erro interno no banco de dados

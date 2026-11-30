@@ -1,0 +1,10 @@
+summary: Verificar disponibilidade da API
+tags:
+  - Sistema
+responses:
+  200:
+    description: API online
+    examples:
+      application/json:
+        message: GestaoPy API
+        status: online

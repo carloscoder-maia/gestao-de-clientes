@@ -1,0 +1,43 @@
+summary: Atualizar os dados de um cliente
+tags:
+  - Clientes
+consumes:
+  - application/json
+parameters:
+  - name: id
+    in: path
+    type: integer
+    required: true
+    description: ID do cliente
+  - in: body
+    name: cliente
+    required: true
+    schema:
+      type: object
+      required:
+        - nome
+        - email
+      properties:
+        nome:
+          type: string
+          example: Maria Silva
+        email:
+          type: string
+          example: maria@example.com
+        telefone:
+          type: string
+          example: "19977778888"
+        endereco:
+          type: string
+          example: Valinhos, SP
+responses:
+  200:
+    description: Cliente atualizado com sucesso
+  400:
+    description: Dados inválidos
+  404:
+    description: Cliente não encontrado
+  409:
+    description: Conflito de dados
+  500:
+    description: Erro interno no banco de dados
