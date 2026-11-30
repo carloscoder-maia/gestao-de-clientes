@@ -13,6 +13,17 @@ O GestaoPy é uma API REST para gerenciamento de clientes, desenvolvida em Pytho
 
 Desenvolvi este projeto para aprimorar meus conhecimentos em desenvolvimento back-end, integração com bancos de dados e organização de aplicações, aplicando boas práticas de programação e testes automatizados.
 
+## Demonstração online
+
+- [Acessar API](https://gestao-de-clientes-yr82.onrender.com)
+- [Documentação Swagger](https://gestao-de-clientes-yr82.onrender.com/apidocs/)
+
+A aplicação está hospedada no Render e pode ser testada diretamente pelo Swagger, sem necessidade de instalação local.
+
+Por utilizar uma hospedagem gratuita, a primeira requisição pode demorar alguns segundos.
+
+A API é destinada à demonstração, não possui autenticação e deve ser utilizada apenas com dados fictícios. Os dados armazenados podem ser perdidos após reinicializações.
+
 ## Funcionalidades
 
 - Cadastro, consulta, atualização e exclusão de clientes (CRUD).
